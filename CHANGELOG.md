@@ -2,7 +2,7 @@
 
 ## 4.0.0
 
-- First LTS release for Minecraft 26.4 (successor to SpeedPathsV3)
+- First LTS release for Minecraft 1.21.11 through 26.4 (successor to SpeedPathsV3)
 - Singular data pack folders, GitHub-only install banner
 - Rideable boosts use the rideables entity type tag; saddled pigs use the saddle equipment slot
 - Donkeys and skeleton horses get Speed V on every road. Other rideables get Speed IV, or Speed V on smooth quartz

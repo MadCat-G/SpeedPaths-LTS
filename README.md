@@ -2,11 +2,11 @@
 
 This is a data pack that lets players and some rideable animals move faster on smooth roads. Walking or riding on those roads gives a speed boost, so builders can make fast paths through a base or city.
 
-This data pack is compatible with Minecraft 26.4.
+This data pack is compatible with Minecraft versions 1.21.11 through 26.4.
 
 | Zip file | Supported Minecraft versions |
 |---|---|
-| SpeedPaths-mc26.4.zip | 26.4 |
+| SpeedPaths-mc26.4.zip | 1.21.11 through 26.4 |
 
 These are the road blocks this pack supports.
 
