@@ -5,6 +5,7 @@
 - First LTS release for Minecraft 26.4 (successor to SpeedPathsV3)
 - Singular data pack folders, GitHub-only install banner
 - Rideable boosts use the rideables entity type tag; saddled pigs use the saddle equipment slot
+- Donkeys and skeleton horses get Speed V on every road. Other rideables get Speed IV, or Speed V on smooth quartz
 - One helper checks the road blocks instead of repeating the same probes
 - One zip. Players and rideables both get the boost on dirt path
 - Players and rideables share the same road block tags

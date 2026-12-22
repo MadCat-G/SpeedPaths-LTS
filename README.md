@@ -10,16 +10,14 @@ This data pack is compatible with Minecraft 26.4.
 
 These are the road blocks this pack supports.
 
-| Block | Speed | Also counts |
-|---|---|---|
-| Smooth stone | Slower road | Smooth stone slab |
-| Smooth sandstone | Slower road | Smooth sandstone slab, smooth sandstone stairs |
-| Smooth red sandstone | Slower road | Smooth red sandstone slab, smooth red sandstone stairs |
-| Smooth basalt | Slower road | None |
-| Dirt path | Slower road | None |
-| Smooth quartz | Faster road | Smooth quartz slab, smooth quartz stairs |
-
-Players get Speed II on the slower roads and Speed III on quartz. Horses, mules, llamas and trader llamas get Speed IV on the slower roads and Speed V on quartz. Donkeys get Speed V, then Speed VI on quartz. Skeleton horses get Speed V on both road types. Saddled pigs get Speed V for 3 seconds, or Speed VI on quartz. Players and rideables both get the boost on dirt path.
+| Block | Player | Horse, mule, llama, trader llama, saddled pig | Donkey, skeleton horse | Also counts |
+|---|---|---|---|---|
+| Smooth stone | Speed II | Speed IV | Speed V | Smooth stone slab |
+| Smooth sandstone | Speed II | Speed IV | Speed V | Smooth sandstone slab, smooth sandstone stairs |
+| Smooth red sandstone | Speed II | Speed IV | Speed V | Smooth red sandstone slab, smooth red sandstone stairs |
+| Smooth basalt | Speed II | Speed IV | Speed V | None |
+| Dirt path | Speed II | Speed IV | Speed V | None |
+| Smooth quartz | Speed III | Speed V | Speed V | Smooth quartz slab, smooth quartz stairs |
 
 Players standing on the edge of a road block still get the boost. A road hidden one block under the floor also works. The boost lasts 2 seconds after leaving the block, or 3 seconds for pigs.
 
