@@ -1,0 +1,4 @@
+dist/
+release-notes.md
+.bundle/
+vendor/bundle/
