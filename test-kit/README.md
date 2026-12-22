@@ -17,7 +17,7 @@ Gives:
 | Item | Purpose |
 |---|---|
 | Summoning book | Click a name to spawn that rideable already tamed and saddled in front of you |
-| Smooth stone, smooth sandstone, dirt path, smooth quartz, and matching slabs | The supported road blocks |
+| Smooth stone, smooth sandstone, smooth red sandstone, smooth basalt, dirt path, smooth quartz, matching slabs, and stairs where they exist | The supported road blocks |
 | Carrot on a stick, warped fungus on a stick | Steer a saddled pig or strider |
 
 The first book page lists the rideables this pack boosts. The second page lists other vanilla rideables, which this pack does not boost.

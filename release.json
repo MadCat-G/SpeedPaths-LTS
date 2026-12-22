@@ -5,11 +5,5 @@
   "mcmeta": {
     "min_format": 129,
     "max_format": 129
-  },
-  "variants": {
-    "plain": {
-      "dir": "variants/plain",
-      "description_suffix": " (plain)"
-    }
   }
 }

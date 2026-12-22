@@ -2,16 +2,24 @@
 
 This is a data pack that lets players and some rideable animals move faster on smooth roads. Walking or riding on those roads gives a speed boost, so builders can make fast paths through a base or city.
 
-This data pack is compatible with Minecraft 26.4. Find the right zip file for your version.
+This data pack is compatible with Minecraft 26.4.
 
 | Zip file | Supported Minecraft versions |
 |---|---|
 | SpeedPaths-mc26.4.zip | 26.4 |
-| SpeedPaths-plain-mc26.4.zip | 26.4 |
 
-The default zip boosts players on dirt path as well as smooth stone, smooth sandstone and smooth quartz. The plain zip leaves dirt path out of the player roads. Rideable boosts are the same in both zips.
+These are the road blocks this pack supports.
 
-Players get Speed II on smooth stone, smooth sandstone and dirt path, and Speed III on smooth quartz. Horses, mules, llamas and trader llamas get Speed IV on the slower roads and Speed V on quartz. Donkeys get Speed V, then Speed VI on quartz. Skeleton horses get Speed V on both road types. Saddled pigs get Speed V for 3 seconds, or Speed VI on quartz. Slabs of the smooth blocks count as the same roads.
+| Block | Speed | Also counts |
+|---|---|---|
+| Smooth stone | Slower road | Smooth stone slab |
+| Smooth sandstone | Slower road | Smooth sandstone slab, smooth sandstone stairs |
+| Smooth red sandstone | Slower road | Smooth red sandstone slab, smooth red sandstone stairs |
+| Smooth basalt | Slower road | None |
+| Dirt path | Slower road | None |
+| Smooth quartz | Faster road | Smooth quartz slab, smooth quartz stairs |
+
+Players get Speed II on the slower roads and Speed III on quartz. Horses, mules, llamas and trader llamas get Speed IV on the slower roads and Speed V on quartz. Donkeys get Speed V, then Speed VI on quartz. Skeleton horses get Speed V on both road types. Saddled pigs get Speed V for 3 seconds, or Speed VI on quartz. Players and rideables both get the boost on dirt path.
 
 Players standing on the edge of a road block still get the boost. A road hidden one block under the floor also works. The boost lasts 2 seconds after leaving the block, or 3 seconds for pigs.
 
@@ -33,7 +41,7 @@ It gives a summoning book, the supported road blocks, and riding tools. See `tes
 
 ## Download
 
-Pick the zip that matches your Minecraft version from [Releases](https://github.com/MadCat-G/SpeedPaths-LTS/releases).
+Download SpeedPaths-mc26.4.zip from [Releases](https://github.com/MadCat-G/SpeedPaths-LTS/releases).
 
 ## Problems
 
